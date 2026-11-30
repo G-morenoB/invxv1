@@ -54,7 +54,7 @@ export const invitation = {
     title: "Galería",
     // Rutas de tus fotos (guárdalas en /public/gallery/). Agrega o quita las que quieras.
     // Mientras estén vacías se ven recuadros punteados.
-    photos: ["", "", "", "", ""],
+    photos: ["././public/gallery/1.jpe", "././public/gallery/2.jpe", "././public/gallery/3.jpe", "././public/gallery/4.jpe", "././public/gallery/5.jpe"],
     autoplayMs: 4500, // tiempo entre fotos; 0 = sin avance automático
   },
 

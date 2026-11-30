@@ -82,7 +82,7 @@ export const invitation = {
     cover: "/backgrounds/portada.jpg",
     countdown: "/backgrounds/cuenta-regresiva.jpg",
     gift: "/backgrounds/regalo.jpg",
-    gallery: "/backgrounds/galeria2.jpg",
+    gallery: "/backgrounds/galeria2.jpe",
     parents: "/backgrounds/padres.jpg",
   },
 

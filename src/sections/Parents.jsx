@@ -13,7 +13,7 @@ const Lines = ({ lines }) => (
 );
 
 export default function Parents() {
-  const { intro, mother, father, thanks } = invitation.parents;
+  const { intro, mother, father, thanks,madrina,intro2 } = invitation.parents;
 
   return (
     <Section id="padres" className="text-paper-light">

@@ -35,6 +35,15 @@ export default function Parents() {
           <Reveal variant="up" delay={950}><Lines lines={father} /></Reveal>
         </div>
 
+        <Reveal variant="up" delay={100}>
+          <p className="font-title text-2xl uppercase leading-snug tracking-wider">{intro2}</p>
+        </Reveal>
+
+        <div className="my-8 space-y-4">
+          <Reveal variant="up" delay={450}><Lines lines={madrina} /></Reveal>
+          <Reveal variant="zoom" delay={700}><p className="font-title text-3xl">&</p></Reveal>
+        </div>
+
         <Reveal variant="up" delay={1300}>
           <p className="font-title text-xl uppercase leading-snug tracking-wider">{thanks}</p>
         </Reveal>

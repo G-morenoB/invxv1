@@ -7,11 +7,11 @@
 export const invitation = {
   // Portada
   title: "Mis XV años",
-  name: "Sofía",
+  name: "Alejandra",
 
   // Fecha y hora de la ceremonia (la cuenta regresiva y el calendario la usan).
   // month: 1 = enero ... 12 = diciembre. hour en formato 24 h.
-  event: { year: 2027, month: 3, day: 6, hour: 15, minute: 0 },
+  event: { year: 2027, month: 1, day: 16, hour: 17, minute: 0 },
 
   // Música de fondo: coloca tu archivo en /public/music/ y ajusta el nombre.
   music: { src: "/music/cancion.mp3", volume: 0.6 },
@@ -28,24 +28,24 @@ export const invitation = {
     ],
   },
 
-  saveTheDate: { title: "Save the date" },
+  saveTheDate: { title: "Guarda la fecha" },
 
   countdown: { title: "Solo faltan", finished: "¡Llegó el gran día!" },
 
   ceremony: {
-    title: "Ceremonia religiosa",
-    place: "XXXXXX XXXXXXX",
-    address: "XXXXX XXXX",
-    time: "3:00 PM",
+    title: "Misa",
+    place: "Iglesia María Estrella del Mar",
+    address: "Fuerza Aérea Mexicana(Pie de la cuesta)",
+    time: "5:00 PM",
     buttonLabel: "Ver ubicación",
     mapUrl: "https://maps.google.com", // ← pega aquí el enlace de Google Maps
   },
 
   reception: {
     title: "Recepción",
-    place: "XXXXXX XXXXXXX",
-    address: "XXXXX XXXX",
-    time: "4:00 PM",
+    place: "Campo de futbol",
+    address: "Piedras azules",
+    time: "7:00 PM",
     buttonLabel: "Ver ubicación",
     mapUrl: "https://maps.google.com",
   },
@@ -55,19 +55,21 @@ export const invitation = {
     // Rutas de tus fotos (guárdalas en /public/gallery/). Agrega o quita las que quieras.
     // Mientras estén vacías se ven recuadros punteados.
     photos: ["/gallery/1.jpe", "/gallery/2.jpe", "/gallery/3.jpe", "/gallery/4.jpe", "/gallery/5.jpe"],
-    autoplayMs: 4500, // tiempo entre fotos; 0 = sin avance automático
+    autoplayMs: 3000, // tiempo entre fotos; 0 = sin avance automático
   },
 
   gift: {
     title: "Sugerencia de regalo",
-    type: "Lluvia de sobres",
-    note: "En el evento podrás encontrar una caja",
+    type: "Regalo sorpresa",
+    note: "",
   },
 
   parents: {
     intro: "Acompañada siempre por el amor de mis padres:",
-    mother: ["XXXXX XXXXXXX", "XXXXXXX XXXXXX"],
-    father: ["XXXXX XXXXXXX", "XXXXXXX XXXXXX"],
+    mother: ["Diocelina", "Leyva López"],
+    father: ["Alejadro", "Cruz Manzanares"],
+    intro2: "Acompañada siempre por el amor de mis padres:",
+    madrina: ["Matilde", "López Mendoza"],
     thanks: "Gracias a quienes hacen este día aún más especial con su amor y compañía.",
   },
 

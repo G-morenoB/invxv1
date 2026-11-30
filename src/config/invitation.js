@@ -38,7 +38,7 @@ export const invitation = {
     address: "Fuerza Aérea Mexicana(Pie de la cuesta)",
     time: "5:00 PM",
     buttonLabel: "Ver ubicación",
-    mapUrl: "https://maps.google.com", // ← pega aquí el enlace de Google Maps
+    mapUrl: "https://maps.app.goo.gl/tEM3RkkBFpTfaeGu7?g_st=ic", // ← pega aquí el enlace de Google Maps
   },
 
   reception: {
@@ -82,7 +82,7 @@ export const invitation = {
     cover: "/backgrounds/portada.jpg",
     countdown: "/backgrounds/cuenta-regresiva.jpg",
     gift: "/backgrounds/regalo.jpg",
-    gallery: "/backgrounds/galeria.jpg",
+    gallery: "/backgrounds/galeria2.jpg",
     parents: "/backgrounds/padres.jpg",
   },
 

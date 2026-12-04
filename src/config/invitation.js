@@ -94,10 +94,10 @@ export const invitation = {
    */
   images: {
     // Portada
-    coverTopLeft: "", // reloj de bolsillo
+    coverTopLeft: "/images/reloj.png", // reloj de bolsillo
     coverTopRight: "/images/carta.jpe", // cartas
     coverBottomLeft: "/images/naipe.jpe", // naipes / sombrero
-    coverBottomRight: "", // frasco azul / taza
+    coverBottomRight: "/images/hongo.png", // frasco azul / taza
     // Intro
     introTopLeft: "", // cartas y rosa
     introMiddleLeft: "", // sombrero de copa

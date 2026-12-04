@@ -96,29 +96,29 @@ export const invitation = {
     // Portada
     coverTopLeft: "/images/reloj.png", // reloj de bolsillo
     coverTopRight: "/images/carta.jpe", // cartas
-    coverBottomLeft: "/images/naipe.jpe", // naipes / sombrero
-    coverBottomRight: "/images/hongo.png", // frasco azul / taza
+    coverBottomLeft: "/images/naipe.jpe", // naipe
+    coverBottomRight: "/images/hongo.png", // hongo
     // Intro
-    introTopLeft: "/images/cartaq.jpg", // cartas y rosa
+    introTopLeft: "/images/cartaq.jpg", // naipe
     introMiddleLeft: "/images/sombrero.png", // sombrero de copa
-    introRight: "/images/rose-png", // rosas rojas
-    introBottomRight: "/images/cartaj.jpg", // cartas
+    introRight: "/images/rose.png", // rosa
+    introBottomRight: "/images/cartaj.jpg", // naipe
     // Save the date
-    saveTopRight: "", // frasco "Drink me"
-    saveLeft: "", // rosa azul
+    saveTopRight: "/images/botella.png", // frasco "Drink me"
+    saveLeft: "/images/rosaazul.png", // rosa azul
     // Cuenta regresiva
-    countdownRabbit: "", // conejo blanco
+    countdownRabbit: "/images/conejoreloj.png", // conejo blanco
     // Eventos
-    ceremonyImage: "", // libros, taza, reloj
+    ceremonyImage: "/images/libros.png", // libros, taza, reloj
     receptionImage: "", // sombrero con naipes
     // Regalo
-    giftRabbit: "", // conejo con trompeta
+    giftRabbit: "/images/conejo.png", // conejo con trompeta
     giftBag: "", // bolsas de regalo
     // Padres
-    parentsTopLeft: "", // carta
-    parentsTopRight: "", // corona
-    parentsLeft: "", // libro / naipe
+    parentsTopLeft: "/images/conejocarta.png", // carta
+    parentsTopRight: "/images/corona.png", // corona
+    parentsLeft: "/images/queen.png", // libro / naipe
     parentsBottomLeft: "", // cartas
-    parentsBottomRight: "", // cartas
+    parentsBottomRight: "/images/amarillo.png", // cartas
   },
 };

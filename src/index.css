@@ -3,6 +3,10 @@
 /* ───────────── Tema: cambia colores y tipografías aquí ───────────── */
 @theme {
   --font-display: "Almendra Display", "Georgia", serif;
+  /* Nombre, "MIS XV AÑOS" y "SAVE THE DATE": letra chueca estilo Alicia */
+  --font-name: "Henny Penny", "Almendra Display", "Georgia", serif;
+  /* Texto a mano en mayúsculas de la intro */
+  --font-hand: "Delicious Handrawn", "Gaegu", "Comic Sans MS", cursive;
   --font-title: "Almendra", "Georgia", serif;
   --font-body: "Special Elite", "Courier New", monospace;
 
@@ -70,7 +74,7 @@ body {
     opacity 0.5s ease var(--d, 0ms),
     transform 0.9s cubic-bezier(0.34, 1.56, 0.64, 1) var(--d, 0ms);
 }
-.letter[data-in="true"] { opacity: 1; transform: none; }
+.letter[data-in="true"] { opacity: 1; transform: rotate(var(--r, 0deg)); }
 
 /* Movimientos continuos y suaves */
 @keyframes float-soft {
@@ -112,4 +116,18 @@ body {
   html { scroll-behavior: auto; scroll-snap-type: none; }
   .reveal, .letter { opacity: 1; transform: none !important; transition: none; }
   .float-soft, .pulse-soft, .beat, .wiggle, .tick { animation: none; }
+}
+
+/* ───────────── Letras de la portada ───────────── */
+/* Dorado con degradado para "MIS XV AÑOS" y la fecha */
+.text-gold {
+  background: linear-gradient(180deg, #fff3c4 0%, #f1d27a 35%, #c9972f 70%, #8a5f17 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 2px 1px rgb(60 30 0 / 0.55));
+}
+/* Sombra suave para el nombre blanco */
+.name-shadow {
+  text-shadow: 0 5px 6px rgb(0 0 0 / 0.45), 0 1px 0 rgb(0 0 0 / 0.3);
 }

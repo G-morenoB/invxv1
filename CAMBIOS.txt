@@ -1,0 +1,11 @@
+Copia estas carpetas encima de tu proyecto (src/ e index.html) y acepta reemplazar.
+
+Archivos nuevos:   src/components/MagicClockButton.jsx
+Reemplazados:      src/components/Section.jsx, ImageSlot.jsx, AnimatedText.jsx
+                   src/sections/Cover.jsx, Intro.jsx, SaveTheDate.jsx
+                   src/index.css, index.html
+                   src/config/invitation.js  (SOLO cambia "/images/rose-png" -> "/images/rose.png"
+                                             y los comentarios; tus datos quedan igual.
+                                             Si ya lo editaste de nuevo, corrige solo esa linea.)
+
+Puedes borrar (ya no se usan): src/sections/DressCode.jsx, src/components/Draw.jsx

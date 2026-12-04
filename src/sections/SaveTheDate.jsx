@@ -9,6 +9,9 @@ const pad = (n) => String(n).padStart(2, "0");
 export default function SaveTheDate() {
   const { event, saveTheDate } = invitation;
   const date = new Date(event.year, event.month - 1, event.day);
+  // Palabra resaltada en rojo (índice). "Save the date" → "the"; "Guarda la fecha" → "la".
+  const words = saveTheDate.title.split(" ");
+  const accent = saveTheDate.accentWord ?? 1;
   const weekday = new Intl.DateTimeFormat("es-MX", { weekday: "long" }).format(date);
 
   return (
@@ -17,7 +20,14 @@ export default function SaveTheDate() {
       <ImageSlot slot="saveLeft" label="Rosa azul" variant="left" delay={700} className="absolute -left-4 top-[28%] h-28 w-20" />
 
       <Reveal variant="down">
-        <h2 className="mb-6 font-display text-5xl uppercase text-ink">{saveTheDate.title}</h2>
+        <h2 className="mb-6 font-name text-[length:clamp(2.1rem,10vw,3rem)] uppercase leading-none text-ink">
+          {words.map((w, i) => (
+            <span key={i} className={i === accent ? "text-wine" : ""}>
+              {w}
+              {i < words.length - 1 ? " " : ""}
+            </span>
+          ))}
+        </h2>
       </Reveal>
 
       <Calendar year={event.year} month={event.month} day={event.day} />

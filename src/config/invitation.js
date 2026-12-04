@@ -79,7 +79,7 @@ export const invitation = {
    * o cambia la ruta. Si una ruta queda vacía se usa un color liso.
    */
   backgrounds: {
-    cover: "/backgrounds/portada.jpg",
+    cover: "/backgrounds/portada1.jpg",
     countdown: "/backgrounds/cuenta-regresiva.jpg",
     gift: "/backgrounds/regalo.jpg",
     gallery: "/backgrounds/galeria.jpg",
@@ -99,10 +99,10 @@ export const invitation = {
     coverBottomLeft: "/images/naipe.jpe", // naipes / sombrero
     coverBottomRight: "/images/hongo.png", // frasco azul / taza
     // Intro
-    introTopLeft: "", // cartas y rosa
-    introMiddleLeft: "", // sombrero de copa
-    introRight: "", // rosas rojas
-    introBottomRight: "", // cartas
+    introTopLeft: "/images/cartaq.jpg", // cartas y rosa
+    introMiddleLeft: "/images/sombrero.png", // sombrero de copa
+    introRight: "/images/rose-png", // rosas rojas
+    introBottomRight: "/images/cartaj.jpg", // cartas
     // Save the date
     saveTopRight: "", // frasco "Drink me"
     saveLeft: "", // rosa azul

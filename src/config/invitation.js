@@ -23,8 +23,8 @@ export const invitation = {
   intro: {
     buttonLabel: "Dale clic para empezar la magia",
     paragraphs: [
-      "Hay historias y personas que no voy a olvidar y recuerdos como este que siempre voy a guardar.",
-      "Porque son parte de mi vida es mi deseo que compartan conmigo este día tan especial.",
+      "El secreto, es rodearse de personas que te hagan sonreir el corazón.",
+      "Es entonces, y solo entonces, que estarás en el País de las Maravillas.",
     ],
   },
 
@@ -45,7 +45,7 @@ export const invitation = {
     title: "Recepción",
     place: "Campo de futbol",
     address: "Piedras azules",
-    time: "7:00 PM",
+    time: "7:30 PM",
     buttonLabel: "Ver ubicación",
     mapUrl: "https://maps.app.goo.gl/nnEaxSDtnvxd6SmV7",
   },
@@ -61,7 +61,7 @@ export const invitation = {
   gift: {
     title: "Sugerencia de regalo",
     type: "Regalo sorpresa",
-    note: "",
+    note: "Lluvia de sobres",
   },
 
   parents: {

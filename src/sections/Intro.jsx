@@ -9,20 +9,7 @@ export default function Intro({ onOpen }) {
   const { clockTop = "Dale clic para", clockBottom = "Empezar la magia", paragraphs } = invitation.intro;
 
   return (
-    <Section id="intro" className="bg-parchment" padding="px-2.5 pb-14 pt-6" justify="justify-start">
-      {/* Continuación del fondo de la portada: se ve en las esquinas de arriba, a los lados del arco */}
-      <div
-        aria-hidden="true"
-        className="absolute inset-x-0 top-0 -z-10 h-[30%]"
-        style={{
-          backgroundImage: invitation.backgrounds.cover ? `url(${invitation.backgrounds.cover})` : undefined,
-          backgroundSize: "cover",
-          backgroundPosition: "center bottom",
-          maskImage: "linear-gradient(to bottom, #000 78%, transparent)",
-          WebkitMaskImage: "linear-gradient(to bottom, #000 78%, transparent)",
-        }}
-      />
-
+    <Section id="intro" padding="px-2.5 pb-14 pt-6" justify="justify-start">
       {/* Arco de papel (casi todo el ancho de la pantalla) */}
       <Reveal variant="up" className="relative z-10 w-full">
         <div className="flex w-full flex-col items-center rounded-t-[999px] rounded-b-2xl bg-paper-light px-8 pb-12 pt-16 shadow-[0_0_0_1px_rgba(43,29,23,0.08)]">

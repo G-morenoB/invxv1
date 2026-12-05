@@ -120,14 +120,23 @@ body {
 
 /* ───────────── Letras de la portada ───────────── */
 /* Dorado con degradado para "MIS XV AÑOS" y la fecha */
+/* Dorado con degradado para "MIS XV AÑOS" y la fecha */
 .text-gold {
-  background: linear-gradient(180deg, #fff3c4 0%, #f1d27a 35%, #c9972f 70%, #8a5f17 100%);
+  background: linear-gradient(180deg, #fff6cf 0%, #f6d97c 38%, #d9a43a 70%, #a8731c 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  filter: drop-shadow(0 2px 1px rgb(60 30 0 / 0.55));
+  /* Espacio extra para que el degradado cubra también la tilde de la Ñ y los números que bajan.
+     Sin esto, lo que sale de la caja de la línea se vuelve transparente ("se corta"). */
+  padding: 0.3em 0.2em;
+  /* Contorno oscuro (4 sombras de 1px) + sombra suave: separa el dorado de los rombos claros */
+  filter:
+    drop-shadow(1px 0 0 #2a1200) drop-shadow(-1px 0 0 #2a1200)
+    drop-shadow(0 1px 0 #2a1200) drop-shadow(0 -1px 0 #2a1200)
+    drop-shadow(0 3px 4px rgb(0 0 0 / 0.6));
 }
-/* Sombra suave para el nombre blanco */
+
+/* Sombra para el nombre blanco */
 .name-shadow {
-  text-shadow: 0 5px 6px rgb(0 0 0 / 0.45), 0 1px 0 rgb(0 0 0 / 0.3);
+  text-shadow: 0 0 3px rgb(0 0 0 / 0.65), 0 5px 8px rgb(0 0 0 / 0.5);
 }

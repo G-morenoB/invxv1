@@ -1,5 +1,4 @@
 import Section from "../components/Section";
-import Backdrop from "../components/Backdrop";
 import ImageSlot from "../components/ImageSlot";
 import Reveal from "../components/Reveal";
 import AnimatedText from "../components/AnimatedText";
@@ -22,9 +21,7 @@ export default function Cover() {
 
   return (
     // Un poco más corta que la pantalla para que se asome el arco de la intro abajo
-    <Section id="portada" minH="min-h-[92svh]">
-      <Backdrop slot="cover" fallback="bg-wine-dark" />
-
+    <Section id="portada" minH="min-h-[92svh]" overflow="overflow-visible">
       {/*
         Objetos de las esquinas: están puestos con offsets NEGATIVOS (-left / -right / -bottom)
         para que solo se vea una parte, como en la invitación original.
@@ -38,21 +35,21 @@ export default function Cover() {
       <ImageSlot slot="coverBottomLeft" label="Naipe" variant="left" delay={1200} rotate={-14}
         className="absolute -left-[21%] top-[56%] aspect-[674/1037] w-[38%]" />
       <ImageSlot slot="coverBottomRight" label="Hongo" variant="right" delay={1350}
-        className="absolute -bottom-[3%] -right-[12%] aspect-[736/801] w-[50%]" />
+        className="absolute -bottom-[19%] -right-[12%] aspect-[736/801] w-[50%]" />
 
       <Reveal variant="down" delay={100}>
         <p className="text-gold font-name text-[1.7rem] uppercase leading-none tracking-[0.06em]">{title}</p>
       </Reveal>
 
       <h1
-        className="name-shadow mt-4 whitespace-nowrap font-name leading-none text-white"
+        className="name-shadow mt-2 whitespace-nowrap font-name leading-none text-white"
         style={{ fontSize: nameSize(name) }}
       >
         <AnimatedText text={name} delay={350} step={150} wobble />
       </h1>
 
       <Reveal variant="up" delay={1100}>
-        <p className="text-gold mt-8 flex gap-7 font-name text-3xl leading-none">
+        <p className="text-gold mt-6 flex gap-8 font-name text-3xl leading-none">
           {dateParts.map((d, i) => (
             <span key={i}>{d}</span>
           ))}

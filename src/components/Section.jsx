@@ -9,6 +9,7 @@ import { SectionContext } from "./SectionContext";
  *  - minH    : altura mínima        (default "min-h-svh")
  *  - padding : espacios internos    (default "px-8 py-16")
  *  - justify : alineación vertical  (default "justify-center")
+ *  - overflow: "overflow-hidden" (default) recorta lo que sale; "overflow-visible" deja que sobresalga
  */
 export default function Section({
   id,
@@ -16,6 +17,7 @@ export default function Section({
   minH = "min-h-svh",
   padding = "px-8 py-16",
   justify = "justify-center",
+  overflow = "overflow-hidden",
   children,
 }) {
   const ref = useRef(null);
@@ -42,7 +44,7 @@ export default function Section({
       <section
         ref={ref}
         id={id}
-        className={`relative isolate flex ${minH} w-full snap-start flex-col items-center ${justify} overflow-hidden ${padding} text-center ${className}`}
+        className={`relative isolate flex ${minH} w-full snap-start flex-col items-center ${justify} ${overflow} ${padding} text-center ${className}`}
       >
         {children}
       </section>

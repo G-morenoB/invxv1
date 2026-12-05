@@ -5,7 +5,8 @@ import Reveal from "./Reveal";
  * Espacio para una imagen decorativa (con animación de entrada y flotado suave).
  *  - `slot`     : clave dentro de `images` en config/invitation.js
  *  - `label`    : texto del recuadro mientras no hay imagen
- *  - `className`: posición y tamaño (Tailwind).
+ *  - `className`: posición y tamaño (Tailwind). Si solo pones el ancho (w-[..%]) la imagen
+ *                 mantiene su proporción natural; si pones también h-.. o aspect-.. se ajusta a esa caja.
  *                 TRUCO PARA QUE SOLO SE VEA UNA ESQUINA: usa offsets negativos.
  *                 Ej: "absolute -right-[17%] top-[5%] w-[30%] aspect-[691/1056]"
  *                 (la sección recorta lo que sale de la pantalla).
@@ -44,7 +45,7 @@ export default function ImageSlot({
         />
       ) : (
         <div
-          className={`flex h-full w-full items-center justify-center rounded-lg border-2 border-dashed border-black/40 bg-white/45 p-1 text-center font-body text-[10px] leading-tight text-black/70 backdrop-blur-[1px] ${floatClass}`}
+          className={`flex h-full min-h-16 w-full items-center justify-center rounded-lg border-2 border-dashed border-black/40 bg-white/45 p-1 text-center font-body text-[10px] leading-tight text-black/70 backdrop-blur-[1px] ${floatClass}`}
           style={floatStyle}
         >
           <span>

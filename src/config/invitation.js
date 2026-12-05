@@ -23,8 +23,8 @@ export const invitation = {
   intro: {
     buttonLabel: "Dale clic para empezar la magia",
     paragraphs: [
-      "Hay historias y personas que no voy a olvidar y recuerdos como este que siempre voy a guardar.",
-      "Porque son parte de mi vida es mi deseo que compartan conmigo este día tan especial.",
+      "Hay historias y personas que no voy a olvidar, y recuerdos como este que siempre voy a guardar porque son parte de mi vida.",
+      "Es mi deseo que compartan conmigo este día tan especial.",
         ],
   },
 
@@ -67,7 +67,7 @@ export const invitation = {
   parents: {
     intro: "Acompañada siempre por el amor de mis padres:",
     mother: ["Diocelina", "Leyva López"],
-    father: ["Alejadro", "Cruz Manzanares"],
+    father: ["Alejadro", "Cruz Manzanarez"],
     intro2: "Y mi madrina:",
     madrina: ["Matilde", "López Mendoza"],
     thanks: "Gracias a quienes hacen este día aún más especial con su amor y compañía.",

@@ -23,8 +23,10 @@ export const invitation = {
   intro: {
     buttonLabel: "Dale clic para empezar la magia",
     paragraphs: [
-      "El secreto, es rodearse de personas que te hagan sonreir el corazón.",
-      "Es entonces, y solo entonces, que estarás en el País de las Maravillas.",
+      "Hay historias y personas que no voy a olvidar y recuerdos como este que siempre voy a guardar.",
+      "Porque son parte de mi vida es mi deseo que compartan conmigo este día tan especial.",
+      "<<El secreto, es rodearse de personas que te hagan sonreir el corazón.",
+      "Es entonces, y solo entonces, que estarás en el País de las Maravillas.>>",
     ],
   },
 

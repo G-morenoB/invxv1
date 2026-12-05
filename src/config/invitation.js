@@ -67,7 +67,7 @@ export const invitation = {
   parents: {
     intro: "Acompañada siempre por el amor de mis padres:",
     mother: ["Diocelina", "Leyva López"],
-    father: ["Alejadro", "Cruz Manzanarez"],
+    father: ["Alejandro", "Cruz Manzanarez"],
     intro2: "Y mi madrina:",
     madrina: ["Matilde", "López Mendoza"],
     thanks: "Gracias a quienes hacen este día aún más especial con su amor y compañía.",

@@ -48,9 +48,10 @@ export default function Parents() {
         </Reveal>
 
         <div className="my-8 space-y-4">
-          <Reveal variant="up" delay={450}><Lines lines={mother} /></Reveal>
-          <Reveal variant="zoom" delay={700}><p className={`font-title text-3xl ${SHADOW}`}>&</p></Reveal>
           <Reveal variant="up" delay={950}><Lines lines={father} /></Reveal>
+          <Reveal variant="zoom" delay={700}><p className={`font-title text-3xl ${SHADOW}`}>&</p></Reveal>
+          <Reveal variant="up" delay={450}><Lines lines={mother} /></Reveal>
+
         </div>
 
         {intro2 && (

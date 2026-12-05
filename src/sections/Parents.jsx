@@ -20,8 +20,7 @@ export default function Parents() {
       <Backdrop slot="parents" fallback="bg-wine" />
       <ImageSlot slot="parentsTopLeft" label="Carta" variant="left" delay={800} className="absolute left-0 top-0 h-28 w-24" />
       <ImageSlot slot="parentsTopRight" label="Corona" variant="down" delay={1000} className="absolute right-0 top-0 h-24 w-24" />
-      <ImageSlot slot="parentsLeft" label="Libro / naipe" variant="left" delay={1200} className="absolute -left-4 top-[40%] h-36 w-24" />
-      <ImageSlot slot="parentsBottomLeft" label="Cartas" variant="up" delay={1400} className="absolute -bottom-2 left-0 h-28 w-28" />
+      <ImageSlot slot="parentsLeft" label="Libro / naipe" variant="left" delay={1200} className="absolute -left-4 top-[40%] h-70 w-30" />
       <ImageSlot slot="parentsBottomRight" label="Cartas" variant="up" delay={1500} className="absolute -bottom-2 right-0 h-28 w-28" />
 
       <div className="relative z-10 max-w-xs">
@@ -41,7 +40,6 @@ export default function Parents() {
 
         <div className="my-8 space-y-4">
           <Reveal variant="up" delay={450}><Lines lines={madrina} /></Reveal>
-          <Reveal variant="zoom" delay={700}><p className="font-title text-3xl">&</p></Reveal>
         </div>
 
         <Reveal variant="up" delay={1300}>

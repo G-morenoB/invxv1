@@ -34,7 +34,7 @@ export default function Gift() {
 
           <div className="mt-8">
             {hasBag ? (
-              <ImageSlot slot="giftBag" label="Bolsas de regalo" variant="zoom" delay={1250} className="h-28 w-28" />
+              <ImageSlot slot="giftBag" label="Bolsas de regalo" variant="zoom" delay={1250} className="h-50 w-50" />
             ) : (
               <Reveal variant="zoom" delay={1250}><BagsIcon className="float-soft h-24 w-24" /></Reveal>
             )}

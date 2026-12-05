@@ -16,8 +16,8 @@ export default function SaveTheDate() {
 
   return (
     <Section id="fecha" className="bg-parchment">
-      <ImageSlot slot="saveTopRight" label="Frasco" variant="right" delay={500} className="absolute -right-2 top-4 h-28 w-20" />
-      <ImageSlot slot="saveLeft" label="Rosa azul" variant="left" delay={700} className="absolute -left-4 top-[28%] h-28 w-20" />
+      <ImageSlot slot="saveTopRight" label="Frasco" variant="right" delay={500} className="absolute -right-2 top-4 h-40 w-32" />
+      <ImageSlot slot="saveLeft" label="Rosa azul" variant="left" delay={700} className="absolute -left-4 top-[28%] h-38 w-29" />
 
       <Reveal variant="down">
         <h2 className="mb-6 font-name text-[length:clamp(2.1rem,10vw,3rem)] uppercase leading-none text-ink">

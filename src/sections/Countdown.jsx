@@ -30,7 +30,7 @@ export default function Countdown() {
   return (
     <Section id="cuenta-regresiva">
       <Backdrop slot="countdown" fallback="bg-wine-dark" overlay="bg-black/10" />
-      <ImageSlot slot="countdownRabbit" label="Conejo blanco" variant="right" delay={1000} className="absolute -bottom-2 -right-2 h-36 w-28" />
+      <ImageSlot slot="countdownRabbit" label="Conejo blanco" variant="right" delay={1000} className="absolute -bottom-2 -right-2 h-65 w-37" />
 
       <div className="relative z-10">
         <Reveal variant="down">

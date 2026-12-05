@@ -14,7 +14,7 @@ export const invitation = {
   event: { year: 2027, month: 1, day: 16, hour: 17, minute: 0 },
 
   // Música de fondo: coloca tu archivo en /public/music/ y ajusta el nombre.
-  music: { src: "/music/cancion.mp3", volume: 0.6 },
+  music: { src: "/music/alice.mp3", volume: 0.6 },
 
   // true  → los espacios vacíos muestran un recuadro punteado con su nombre.
   // false → los espacios sin imagen no se ven (úsalo al terminar).
@@ -68,7 +68,7 @@ export const invitation = {
     intro: "Acompañada siempre por el amor de mis padres:",
     mother: ["Diocelina", "Leyva López"],
     father: ["Alejadro", "Cruz Manzanares"],
-    intro2: "Acompañada siempre por el amor de mis padres:",
+    intro2: "Y mi madrina:",
     madrina: ["Matilde", "López Mendoza"],
     thanks: "Gracias a quienes hacen este día aún más especial con su amor y compañía.",
   },
@@ -110,10 +110,10 @@ export const invitation = {
     countdownRabbit: "/images/conejoreloj.png", // conejo blanco
     // Eventos
     ceremonyImage: "/images/libros.png", // libros, taza, reloj
-    receptionImage: "", // sombrero con naipes
+    receptionImage: "/images/sombreroNaipes.png", // sombrero con naipes
     // Regalo
     giftRabbit: "/images/conejo.png", // conejo con trompeta
-    giftBag: "", // bolsas de regalo
+    giftBag: "/images/alicia.png", // bolsas de regalo
     // Padres
     parentsTopLeft: "/images/conejocarta.png", // carta
     parentsTopRight: "/images/corona.png", // corona

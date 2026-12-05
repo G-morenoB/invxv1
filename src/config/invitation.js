@@ -25,8 +25,7 @@ export const invitation = {
     paragraphs: [
       "Hay historias y personas que no voy a olvidar y recuerdos como este que siempre voy a guardar.",
       "Porque son parte de mi vida es mi deseo que compartan conmigo este día tan especial.",
-      "<<El secreto, es rodearse de personas que te hagan sonreir el corazón. Es entonces, y solo entonces, que estarás en el País de las Maravillas.>>",
-    ],
+        ],
   },
 
   saveTheDate: { title: "Guarda la fecha" },
@@ -55,7 +54,7 @@ export const invitation = {
     title: "Galería",
     // Rutas de tus fotos (guárdalas en /public/gallery/). Agrega o quita las que quieras.
     // Mientras estén vacías se ven recuadros punteados.
-    photos: ["/gallery/1.jpe", "/gallery/2.jpe", "/gallery/3.jpe", "/gallery/4.jpe", "/gallery/5.jpe"],
+    photos: ["/gallery/1.png", "/gallery/2.jpe", "/gallery/3.jpe", "/gallery/4.jpe", "/gallery/5.jpe", "/gallery/6.jpe"],
     autoplayMs: 2700, // tiempo entre fotos; 0 = sin avance automático
   },
 

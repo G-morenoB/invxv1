@@ -29,7 +29,7 @@ export default function Gift() {
             <p className="mt-3 font-title text-3xl uppercase tracking-widest">{type}</p>
           </Reveal>
           <Reveal variant="up" delay={1050}>
-            <p className="mt-3 max-w-[16rem] font-body text-base uppercase leading-snug text-ink/80">{note}</p>
+            <p className="mt-3 font-title text-3xl uppercase tracking-widest">{note}</p>
           </Reveal>
 
           <div className="mt-8">

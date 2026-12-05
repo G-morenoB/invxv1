@@ -47,7 +47,7 @@ export const invitation = {
     address: "Piedras azules",
     time: "7:00 PM",
     buttonLabel: "Ver ubicación",
-    mapUrl: "https://maps.google.com",
+    mapUrl: "https://maps.app.goo.gl/nnEaxSDtnvxd6SmV7",
   },
 
   gallery: {

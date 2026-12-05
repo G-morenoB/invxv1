@@ -21,15 +21,14 @@ export default function Gift() {
             <h2 className="font-display text-4xl uppercase leading-tight tracking-wider text-wine">{title}</h2>
           </Reveal>
 
-          <Reveal variant="zoom" delay={600} className="mt-8">
-            <div className="wiggle"><EnvelopeIcon className="h-14 w-16" /></div>
-          </Reveal>
-
-          <Reveal variant="up" delay={850}>
-            <p className="mt-3 font-title text-3xl uppercase tracking-widest">{type}</p>
-          </Reveal>
           <Reveal variant="up" delay={1050}>
             <p className="mt-3 font-title text-3xl uppercase tracking-widest">{note}</p>
+          </Reveal>
+         <Reveal variant="zoom" delay={600} className="mt-8">
+          <div className="wiggle"><EnvelopeIcon className="h-14 w-16" /></div>
+          </Reveal>
+          <Reveal variant="up" delay={850}>
+            <p className="mt-3 font-title text-3xl uppercase tracking-widest">{type}</p>
           </Reveal>
 
           <div className="mt-8">

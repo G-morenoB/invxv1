@@ -58,12 +58,14 @@ export const invitation = {
     autoplayMs: 2700, // tiempo entre fotos; 0 = sin avance automático
   },
 
- gift: {
-  title: "Sugerencia de regalo",
+gift: {
+  title: "Opciones de regalo", // ponlo vacío para ocultar el título; ej. "Sugerencia de regalo"
+  intro: "Mi mejor regalo es compartir contigo este gran día... Sin embargo, si deseas obsequiarme algo puedo sugerir:",
   options: [
     { icon: "money", title: "Lluvia de sobres", note: "" },
     { icon: "gift", title: "Regalo sorpresa", note: "" },
   ],
+  outro: "¡Gracias, me encantará!",
 },
 
   parents: {

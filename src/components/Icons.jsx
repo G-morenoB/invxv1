@@ -77,3 +77,26 @@ export const ClockPlayButton = ({ className = "" }) => (
     <path d="M50 42 L82 60 L50 78Z" fill="#f3e7cf" />
   </svg>
 );
+export const MoneyEnvelopeIcon = ({ className = "" }) => (
+  <svg viewBox="0 0 64 64" className={className} fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" strokeLinecap="round" aria-hidden="true">
+    {/* solapa abierta */}
+    <path d="M6 28 L32 8 L58 28" />
+    {/* moneda con $ */}
+    <circle cx="32" cy="27" r="11" fill="var(--color-paper-light)" />
+    <text x="32" y="33" textAnchor="middle" fontSize="16" fontWeight="700" fill="currentColor" stroke="none" style={{ fontFamily: "Georgia, serif" }}>$</text>
+    {/* frente del sobre */}
+    <path d="M6 28 V54 H58 V28" />
+    <path d="M6 28 L32 46 L58 28" />
+  </svg>
+);
+
+export const GiftIcon = ({ className = "" }) => (
+  <svg viewBox="0 0 64 64" className={className} fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" strokeLinecap="round" aria-hidden="true">
+    <rect x="9" y="27" width="46" height="10" rx="1.5" />
+    <path d="M13 37 V57 H51 V37" />
+    <path d="M32 27 V57" />
+    {/* moño */}
+    <path d="M32 27 C23 27 17 22 20 16 C23 10 31 14 32 27" />
+    <path d="M32 27 C41 27 47 22 44 16 C41 10 33 14 32 27" />
+  </svg>
+);

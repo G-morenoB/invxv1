@@ -23,8 +23,8 @@ export const invitation = {
   intro: {
     buttonLabel: "Dale clic para empezar la magia",
     paragraphs: [
-      "Hay historias y personas que no voy a olvidar, y recuerdos como este que siempre voy a guardar porque son parte de mi vida.",
-      "Es mi deseo que compartan conmigo este día tan especial.",
+      "Hay historias y personas que se quedan en el corazón para siempre.",
+      "Me haría muy feliz que me acompañen en esta noche tan mágica para crear juntos un recuerdo inolvidable."
         ],
   },
 
@@ -54,15 +54,17 @@ export const invitation = {
     title: "Galería",
     // Rutas de tus fotos (guárdalas en /public/gallery/). Agrega o quita las que quieras.
     // Mientras estén vacías se ven recuadros punteados.
-    photos: ["/gallery/1.png", "/gallery/2.jpe", "/gallery/3.jpe", "/gallery/4.jpe", "/gallery/5.jpe", "/gallery/6.jpe"],
+    photos: ["/gallery/1.jpg", "/gallery/2.jpe", "/gallery/3.jpe", "/gallery/4.jpe", "/gallery/5.jpe", "/gallery/6.jpe"],
     autoplayMs: 2700, // tiempo entre fotos; 0 = sin avance automático
   },
 
-  gift: {
-    title: "Sugerencia de regalo",
-    type: "Regalo sorpresa",
-    note: "Lluvia de sobres",
-  },
+ gift: {
+  title: "Sugerencia de regalo",
+  options: [
+    { icon: "money", title: "Lluvia de sobres", note: "" },
+    { icon: "gift", title: "Regalo sorpresa", note: "" },
+  ],
+},
 
   parents: {
     intro: "Acompañada siempre por el amor de mis padres:",
